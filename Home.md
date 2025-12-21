@@ -10,4 +10,4 @@ this wiki will help you use the backend api of ft_transcence
 - [User Authentication](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
 - [User-Infos](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Infos)
 - [Friend Managment](https://github.com/Maxime-juncker/ft_transcendence/wiki/Friend-Managment)
-- [Blocked User](https://github.com/Maxime-juncker/ft_transcendence/wiki/Blocked-User]
+- [Blocked User](https://github.com/Maxime-juncker/ft_transcendence/wiki/Blocked-User)
