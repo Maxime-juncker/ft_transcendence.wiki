@@ -7,5 +7,7 @@ this wiki will help you use the backend api of ft_transcence
 
 
 ### User Authentication and Managment
-1. [User Authentication](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
-2. [Get Started](https://github.com/Maxime-juncker/ft_transcendence/wiki/Get-Started)
+- [User Authentication](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
+- [User-Infos](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Infos)
+- [Friend Managment](https://github.com/Maxime-juncker/ft_transcendence/wiki/Friend-Managment)
+- [Blocked User](https://github.com/Maxime-juncker/ft_transcendence/wiki/Blocked-User]
