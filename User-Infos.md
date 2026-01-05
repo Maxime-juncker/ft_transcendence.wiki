@@ -33,6 +33,22 @@ the public infos of the user will be the following json:
 |rank| rank of the user (currently has no effect) |
 
 ***
+### Get a info with token
+(learn to get a token [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication))
+```javascript
+
+const response = await fetch("https://localhost:8081/api/user/get_profile_token", {
+    method: "POST",
+    headers: {
+        'content-type': 'application/json'
+    },
+    body: JSON.stringify({
+        token: data.token
+    })
+});
+```
+
+***
 ### Get a User by Name
 ```javascript
 const response = await fetch(`/api/user/get_profile_name?profile_name=<username>`);
