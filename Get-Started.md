@@ -9,7 +9,6 @@ before running the project you will need a .env file in the root directory (a .e
 | variable   | description                                          |
 |------------|------------------------------------------------------|
 | HOST       | hostname or ip used for oauth2 (leave to localhost)  |
-| JWT_SECRET | the secret phrase used for jwt encryption            |
 
 \
 once you're done just make, the initial build will take some time.
