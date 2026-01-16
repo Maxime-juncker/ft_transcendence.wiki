@@ -1,6 +1,6 @@
 ### How to manage a user
 
-this page will cover how to add / remove friends, block / unblock users, and how to change user infos
+this page will cover how to add / remove friends
 prerequisites
 - a server running
 - most request will require a token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
