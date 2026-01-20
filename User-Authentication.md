@@ -30,7 +30,7 @@ var response = await fetch("https://localhost:8081/api/user/login", {
 	body: JSON.stringify({
 		passw: "<password>",
 		email: "<email>",
-                totp: "<2fa code>"
+		totp: "<2fa code>"
 	})
 })
 ```
@@ -47,3 +47,14 @@ var response = await fetch("https://localhost:8081/api/user/create_guest", {
 ```
 on success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later request
 
+***
+## Login out
+```javascript
+var response = await fetch("https://localhost:8081/api/user/logout", {
+	method: "POST",
+	headers: { 'content-type': 'application/json' },
+	body: JSON.stringify({
+		token: <token>
+	})
+})
+```
