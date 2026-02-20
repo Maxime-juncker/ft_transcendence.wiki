@@ -1,9 +1,8 @@
-
-this page will cover get public infos on a user, you will need an id or a username to continue.
+This page will cover getting public infos on a user, you will need an id or a username to continue.
 
 ***
 
-the public infos of the user will be the following json:
+The public infos of the user will be the following json:
 ```json
 {
     "id":1,
@@ -26,14 +25,14 @@ the public infos of the user will be the following json:
 |avatar     | path of the profile picture of the user  |
 |status     | status of the user (available, busy, in_game, etc...)  |
 |is_login     | is the user online  |
-|source     | source of the user creation (guest: -1, internal: 0, 42 api: 1)  |
-|created at| time of the user creation |
+|source     | source of the user's creation (guest: -1, internal: 0, 42 api: 1)  |
+|created_at| time of the user's creation |
 |elo| current elo score of the user |
-|wins| number of game won |
+|wins| number of games won |
 |rank| rank of the user (currently has no effect) |
 
 ***
-### Get a info with token
+### Get info with token
 (learn to get a token [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication))
 ```javascript
 
