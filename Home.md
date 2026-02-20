@@ -16,5 +16,5 @@ this wiki will help you use the backend api of ft_transcendence
 
 ### Game and Tournament
 - [Game](https://github.com/Maxime-juncker/ft_transcendence/wiki/Game)
-- [Tournament](https://github.com/Maxime-juncker/ft_transcendence/wiki/TournamentMenu)
-- [Tournament](https://github.com/Maxime-juncker/ft_transcendence/wiki/TournamentLobby)
+- [Tournament Menu](https://github.com/Maxime-juncker/ft_transcendence/wiki/TournamentMenu)
+- [Tournament Lobby](https://github.com/Maxime-juncker/ft_transcendence/wiki/TournamentLobby)
