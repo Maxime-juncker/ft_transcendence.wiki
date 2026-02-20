@@ -22,7 +22,6 @@ The `json` will contain the game parameters such as gameId, playerSide, paddleHe
 A `400` status code will be returned if the token is invalid
 A `422` status code will be returned if the game mode is invalid
 A `500` status code will be returned if any other error occured
-```
 ***
 ## Starting a game
 ```javascript
@@ -39,7 +38,6 @@ The `json` will contain the game state.
 A `400` status code will be returned if the token is invalid
 A `404` status code will be returned if the gameId is invalid
 A `500` status code will be returned if any other error occured
-```
 ***
 ## Removing from a queue (online or duel)
 ```javascript
