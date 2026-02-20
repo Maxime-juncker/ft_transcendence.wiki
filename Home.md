@@ -1,6 +1,6 @@
 ### Welcome to the ft_transcendence wiki!
 
-this wiki will help you use the backend api of ft_transcendence
+This wiki will help you use the backend api of ft_transcendence
 
 ### First time using the api ?
 - [Get Started](https://github.com/Maxime-juncker/ft_transcendence/wiki/Get-Started)
