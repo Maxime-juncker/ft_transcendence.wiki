@@ -13,7 +13,7 @@ const response = await fetch(`https://${window.location.host}/api/create-game`,
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json' },
-	body: JSON.stringify({ mode: this.mode, token: MainUser.Instance?.token }),
+	body: JSON.stringify({ mode: <mode>, token: <token> }),
 });
 ```
 On success the `response.status` will be 201 for local and bot, 202 for an online and duel game, then 201 when an opponent is found  
@@ -29,7 +29,7 @@ const response = await fetch(`https://${window.location.host}/api/start-game/${t
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json' },
-	body: JSON.stringify({ token: MainUser.Instance?.token })
+	body: JSON.stringify({ token: <token> })
 });
 ```
 On success the `response.status` will be 200  
@@ -45,7 +45,7 @@ await fetch("/api/chat/removeQueue",
 {
 	method: "DELETE",
 	headers: { 'content-type': 'application/json' },
-	body: JSON.stringify({ token: this.m_user.token })
+	body: JSON.stringify({ token: <token> })
 });
 ```
 On success the `response.status` will be 200
