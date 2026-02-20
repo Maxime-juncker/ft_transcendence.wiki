@@ -1,12 +1,5 @@
 # Tournament Lobby
 
-All request will be written in javascript and assuming the server is running on localhost:8081
-### Prerequisites
-Before starting ft_transcendence run with a self sign certificate, you will need to add this line (or equivalent) to you js file:
-```javascript
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
-```
-***
 ## Start a tournament
 ```javascript
 const res = await fetch('/api/start-tournament',
