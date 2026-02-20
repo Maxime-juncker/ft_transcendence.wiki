@@ -1,6 +1,6 @@
 # User Authentication
 
-All requests will be written in javascript and assuming the server is running on localhost:8081
+All requests will be written in JavaScript and assuming the server is running on localhost:8081
 ### Prerequisites
 Before starting ft_transcendence run with a self sign certificate, you will need to add this line (or equivalent) to your js file:
 ```javascript
@@ -19,7 +19,7 @@ var response = await fetch("https://localhost:8081/api/user/create", {
 	})
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later request
+On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests
 
 ***
 ## Login as user
@@ -34,18 +34,18 @@ var response = await fetch("https://localhost:8081/api/user/login", {
 	})
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later request, the `totp` is needed only if the user has enabled 2fa authentication.
+On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests, the `totp` is needed only if the user has enabled 2fa authentication.
 \
 A `404` status code will be returned on authentication failure
 ***
 ## Login as Guest
-Signing in as a guest is easier, no need to create a user the server will do so for you
+Signing in as a guest is easier, no need to create a user, the server will do so for you
 ```javascript
 var response = await fetch("https://localhost:8081/api/user/create_guest", {
 	method: "POST"
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later request
+On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests
 
 ***
 ## Log out
