@@ -13,7 +13,7 @@ const res = await fetch('/api/start-tournament',
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json' },
-	body: JSON.stringify({ tournamentId: this.tournamentId, token: MainUser.Instance?.token })
+	body: JSON.stringify({ tournamentId: <id>, token: <token> })
 });
 ```
 On success the `response.status` will be 200  
@@ -32,8 +32,8 @@ await fetch('/api/leave-tournament',
 	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify
 	({
-		tournamentId: this.tournamentId,
-		token: MainUser.Instance?.token
+		tournamentId: <id>,
+		token: <token>
 	})
 });
 ```
