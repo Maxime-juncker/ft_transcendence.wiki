@@ -1,17 +1,17 @@
 ### How to manage a user
 
-this page will cover how to add / remove friends
-prerequisites
+This page will cover how to add/remove friends
+### Prerequisites
 - a server running
-- most request will require a token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
+- most requests will require a token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
 
 ***
 
-## Get Friends of user
+## Get Friends of a user
 ```javascript
 var response = await fetch(`/api/friends/get?user_id=<id>`);
 ```
-in case of success, the data will be under this format:
+In case of success, the data will be under this format:
 ```
 [
     {"user1_id":<id1>,"user2_id":<id2>,"pending":<0/1>,"sender_id":<id1 / id2>},
@@ -23,8 +23,8 @@ in case of success, the data will be under this format:
 |------|-------------|
 | user1_id | id of user1 |
 | user2_id | id of user2 |
-| pending | is the request accepted (true or false) |
-| sender_id | who send the request |
+| pending | is the requests accepted (true or false) |
+| sender_id | who sent the request |
 
 
 ***
@@ -54,7 +54,7 @@ const response = await fetch("/api/friends/accept", {
 ***
 ### Removing a Friend
 > [!TIP]
-> use this route to delete a friend request accepted or not
+> Use this route to delete a friend request accepted or not
 
 ```javascript
 const response = await fetch('/api/friends/remove', {
