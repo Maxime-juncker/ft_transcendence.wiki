@@ -1,13 +1,13 @@
 ### How to manage blocked users
 
-this page will cover how to get / add / remove user from your blocked list.
+This page will cover how to get/add/remove users from your blocked list.
 > [!NOTE]
-> this section will require:  
-> a server running. \
-> a token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
+> This section will require:  
+> A server running. \
+> A token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
 
 ***
-### Get Block Users
+### Get Blocked Users
 ```javascript
 const response = await fetch('/api/user/blocked_users', {
 	method: 'POST',
@@ -16,7 +16,7 @@ const response = await fetch('/api/user/blocked_users', {
 });
 ```
 
-this request will return the following json:
+This request will return the following json:
 ```
 [
     { "user2_id": <id> },
@@ -25,13 +25,13 @@ this request will return the following json:
 
 ***
 ### Block a User
-you will need the id of the user to block
+You will need the id of the user to block
 ```javascript
 const res = await fetch('/api/user/block', {
 	method: 'POST',
 	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({ 
-		token: <token>
+		token: <token>,
 		id: <id>
 	})
 });
@@ -39,13 +39,13 @@ const res = await fetch('/api/user/block', {
 
 ***
 ### Unblock a User
-you will need the id of the user to unblock
+You will need the id of the user to unblock
 ```javascript
 const res = await fetch('/api/user/unblock', {
 	method: 'POST',
 	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({ 
-		token: <token>
+		token: <token>,
 		id: <id>
 	})
 });
