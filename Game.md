@@ -51,4 +51,3 @@ await fetch("/api/chat/removeQueue",
 On success the `response.status` will be 200
 \
 A `400` status code will be returned if the token is invalid
-```
