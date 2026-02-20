@@ -1,9 +1,9 @@
-# How to manage blocked users
+# How to manage a user
 
-this page will cover how change password, name, email, avatar, status, delete user, reset user
+This page will cover how to change password, name, email, avatar, status, delete user, reset user
 
 > [!IMPORTANT]
-> you will need a user token for all following request
+> You will need a user token for all following requests
 
 ## Update User Password
 ```typescript
@@ -55,10 +55,10 @@ const response = await fetch("/api/user/update/email", {
 
 ## Update Status
 
-when updating the status, use one of these codes, anything else will default to unknow status
+When updating the status, use one of these codes, anything else will default to unknown status
 |status id| description |
 |--------|----------|
-|-2|UNKNOW|
+|-2|UNKNOWN|
 |-1|UNAVAILABLE|
 |0|AVAILABLE (default)|
 |1|BUSY|
@@ -81,7 +81,7 @@ const response = await fetch("/api/user/set_status", {
 
 ## Upload New Avatar
 > [!TIP]
-> in js/ts the file is expected to be a `FormData` type
+> In JS/TS the file is expected to be a `FormData` type
 
 ```typescript
 var response = await fetch("/api/user/upload/avatar", {
@@ -90,7 +90,7 @@ var response = await fetch("/api/user/upload/avatar", {
 	body: file
 });
 ```
-on success the json data will be:
+On success the json data will be:
 ```
 {
 	Success:	...,
@@ -103,9 +103,9 @@ on success the json data will be:
 
 ***
 
-## Reseting a user
+## Resetting a user
 > [!WARNING]
-> after the request is made, the data will be lost, no going back!
+> After the request is made, the data will be lost, no going back!
 ```typescript
 const response = await fetch ('api/user/reset', {
 	method: "DELETE",
@@ -119,7 +119,7 @@ const response = await fetch ('api/user/reset', {
 
 ## Deleting a user
 > [!WARNING]
-> after the request is made, ALL data will be lost, login back to account will be impossible
+> After the request is made, ALL data will be lost, logging back into the account will be impossible
 ```typescript
 const response = await fetch ('api/user/delete', {
 	method: "DELETE",
