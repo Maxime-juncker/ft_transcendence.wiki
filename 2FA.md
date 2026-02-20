@@ -1,16 +1,16 @@
-## This section will cover how to manage the 2fa of a user
+## This section will cover how to manage the 2FA of a user
 
 > [!IMPORTANT]
 > You will need a user token to continue
 
 > [!WARNING]
-> 2fa is only available on internal profile (user created as guest or via oauth2 will be rejected)
+> 2FA is only available on internal profile (user created as a guest or via oauth2 will be rejected)
 
-to use 2fa a validator app will be required (e.g: google validator) \
-scan the qrcode to get the 2fa code.
+To use 2FA a validator app will be required (e.g: Google Authenticator) \
+Scan the QR code to get the 2FA code.
 
 ***
-## Get new 2fa code
+## Get new 2FA code
 ```typescript
 const response = await fetch("/api/totp/reset", {
 	method: 'POST',
@@ -22,7 +22,7 @@ const response = await fetch("/api/totp/reset", {
 });
 ```
 ***
-## Validate 2fa code
+## Validate 2FA code
 ```typescript
 const response = await fetch("/api/totp/validate", {
 	method: 'POST',
@@ -33,9 +33,9 @@ const response = await fetch("/api/totp/validate", {
 	})	
 });
 ```
-once a 2fa code has been validated, the user must provide the 2fa code at each login
+Once a 2FA code has been validated, the user must provide the 2FA code at each login
 ***
-## Delete 2fa code
+## Delete 2FA code
 ```typescript
 const res = await fetch ('api/user/delete', {
 	method: "DELETE",
