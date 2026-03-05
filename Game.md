@@ -6,7 +6,7 @@ await fetch(`https://${window.location.host}/api/create-game`,
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
-	body: JSON.stringify({ mode: this.mode }),
+	body: JSON.stringify({ mode: <mode> }),
 });
 ```
 On success the `response.status` will be 201 for local and bot, 202 for an online and duel game, then 201 when an opponent is found  
