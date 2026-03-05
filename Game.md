@@ -2,7 +2,7 @@
 
 ## Create a game
 ```javascript
-const response = await fetch(`https://${window.location.host}/api/create-game`,
+await fetch(`https://${window.location.host}/api/create-game`,
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
@@ -18,7 +18,7 @@ A `500` status code will be returned if any other error occurred
 ***
 ## Starting a game
 ```javascript
-const response = await fetch(`https://${window.location.host}/api/start-game/${this.gameId}`,
+await fetch(`https://${window.location.host}/api/start-game/${this.gameId}`,
 {
 	method: 'POST',
 	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
