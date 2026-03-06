@@ -36,15 +36,11 @@ The public infos of the user will be the following json:
 (learn to get a token [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication))
 ```javascript
 
-const response = await fetch("https://localhost:8081/api/user/get_profile_token", {
-    method: "POST",
-    headers: {
-        'content-type': 'application/json'
-    },
-    body: JSON.stringify({
-        token: data.token
-    })
+const res = await fetch(`${host}/api/user/get_profile_token`, {
+	method: "POST",
+	headers: { 'Authorization': `Bearer <token>` },
 });
+
 ```
 
 ***
