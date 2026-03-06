@@ -11,9 +11,9 @@ This page will cover how to get/add/remove users from your blocked list.
 ```javascript
 const response = await fetch('/api/user/blocked_users', {
 	method: 'POST',
-	headers: { 'content-type': 'application/json' },
-	body: JSON.stringify({ token: <token> })
+	headers: { 'Authorization': `Bearer <token>` },
 });
+
 ```
 
 This request will return the following json:
@@ -29,12 +29,12 @@ You will need the id of the user to block
 ```javascript
 const res = await fetch('/api/user/block', {
 	method: 'POST',
-	headers: { 'content-type': 'application/json' },
+	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({ 
-		token: <token>,
-		id: <id>
+		id: id
 	})
 });
+
 ```
 
 ***
@@ -43,10 +43,9 @@ You will need the id of the user to unblock
 ```javascript
 const res = await fetch('/api/user/unblock', {
 	method: 'POST',
-	headers: { 'content-type': 'application/json' },
+	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({ 
-		token: <token>,
-		id: <id>
+		id: id
 	})
 });
 ```
