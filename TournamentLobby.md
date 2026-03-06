@@ -2,12 +2,13 @@
 
 ## Start a tournament
 ```javascript
-const res = await fetch('/api/start-tournament',
+const res = await fetch('/api/tournament/start',
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json' },
-	body: JSON.stringify({ tournamentId: <id>, token: <token> })
+	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	body: JSON.stringify({ lobbyId: <id> })
 });
+
 ```
 On success the `response.status` will be 200  
 \
@@ -19,16 +20,13 @@ A `500` status code will be returned if any other error occurred
 ***
 ## Leave a tournament
 ```javascript
-await fetch('/api/leave-tournament',
+const res = await fetch('/api/tournament/leave',
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json' },
-	body: JSON.stringify
-	({
-		tournamentId: <id>,
-		token: <token>
-	})
+	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	body: JSON.stringify ({ lobbyId: <id> })
 });
+
 ```
 On success the `response.status` will be 200  
 \
