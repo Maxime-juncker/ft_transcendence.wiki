@@ -32,22 +32,21 @@ In case of success, the data will be under this format:
 ```javascript
 var response = await fetch("/api/friends/send_request", {
 	method: "POST",
-	headers: { 'content-type': 'application/json' },
+	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({
-		token: <token>,
-		friend_id: <friend_id>
+		friend_id: friendId
 	})
 });
+
 ```
 ***
 ### Accepting a Request
 ```javascript
-const response = await fetch("/api/friends/accept", {
+response = await fetch("/api/friends/accept", {
 	method: "POST",
-	headers: { 'content-type': 'application/json' },
+	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({
-		token: <token>,
-		friend_id: <friend_id>
+		friend_id: id
 	})
 });
 ```
@@ -59,10 +58,10 @@ const response = await fetch("/api/friends/accept", {
 ```javascript
 const response = await fetch('/api/friends/remove', {
 	method: "DELETE",
-	headers: { 'content-type': 'application/json' },
+	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({
-		token: <token>,
-		friend_id: <friend_id>
+		friend_id: user.id
 	})
 });
+
 ```
