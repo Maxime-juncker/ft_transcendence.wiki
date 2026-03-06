@@ -7,47 +7,39 @@ This page will cover how to change password, name, email, avatar, status, delete
 
 ## Update User Password
 ```typescript
-const response = await fetch("/api/user/update/passw", {
+const res = await fetch("/api/user/update/passw", {
 	method: "POST",
 	headers: {
-		'content-type': 'application/json'
+		'content-type': 'application/json',
+		'Authorization': `Bearer <token>`
 	},
 	body: JSON.stringify({
-		token: <token>,
-		oldPass: <old_password>,
-		newPass: <new_password>
+		oldPass: <oldPass>,
+		newPass: <newPassw>
 	})
 });
+
 ```
 ***
 
 ## Update Name
 ```typescript
-const response = await fetch("/api/user/update/name", {
+const res = await fetch("/api/user/update/name", {
 	method: "POST",
-	headers: {
-		'content-type': 'application/json'
-	},
-	body: JSON.stringify({
-		token: <token>,
-		name: <name>
-	})
+	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	body: JSON.stringify({ name: <name> })
 });
+
 ```
 
 ***
 
 ## Update Email
 ```typescript
-const response = await fetch("/api/user/update/email", {
+const res = await fetch("/api/user/update/email", {
 	method: "POST",
-	headers: {
-		'content-type': 'application/json'
-	},
-	body: JSON.stringify({
-		token: <token>,
-		email: <email>
-	})
+	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	body: JSON.stringify({ email: <email> })
 });
 ```
 
@@ -65,16 +57,14 @@ When updating the status, use one of these codes, anything else will default to 
 |2|IN GAME|
 
 ```typescript
-const response = await fetch("/api/user/set_status", {
+var response = await fetch("/api/user/set_status", {
 	method: "POST",
-	headers: {
-		'content-type': 'application/json'
-	},
+	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
 	body: JSON.stringify({
-		token: <token>,
 		new_status: <status>
 	})
 });
+
 ```
 
 ***
@@ -86,9 +76,10 @@ const response = await fetch("/api/user/set_status", {
 ```typescript
 var response = await fetch("/api/user/upload/avatar", {
 	method: "POST",
-	headers: { 'token': this.m_token },
+	headers: { 'Authorization': `Bearer <token>` },
 	body: file
 });
+
 ```
 On success the json data will be:
 ```
@@ -107,13 +98,11 @@ On success the json data will be:
 > [!WARNING]
 > After the request is made, the data will be lost, no going back!
 ```typescript
-const response = await fetch ('api/user/reset', {
+const res = await fetch ('api/user/reset', {
 	method: "DELETE",
-	headers: { 'content-type': 'application/json' },
-	body: JSON.stringify({
-		token: <token>
-	})
+	headers: { 'Authorization': `Bearer <token>` },
 });
+
 ```
 ***
 
@@ -121,12 +110,10 @@ const response = await fetch ('api/user/reset', {
 > [!WARNING]
 > After the request is made, ALL data will be lost, logging back into the account will be impossible
 ```typescript
-const response = await fetch ('api/user/delete', {
+const res = await fetch ('api/user/delete', {
 	method: "DELETE",
-	headers: { 'content-type': 'application/json' },
-	body: JSON.stringify({
-		token: <token>
-	})
+	headers: { 'Authorization': `Bearer <token>` },
 });
+
 ```
 
