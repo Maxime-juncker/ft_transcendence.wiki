@@ -3,16 +3,14 @@
 This page will cover how to change password, name, email, avatar, status, delete user, reset user
 
 > [!IMPORTANT]
-> You will need a user token for all following requests
+> You will need a jwt_session cookie for all following requests
 
 ## Update User Password
 ```typescript
 const res = await fetch("/api/user/update/passw", {
 	method: "POST",
-	headers: {
-		'content-type': 'application/json',
-		'Authorization': `Bearer <token>`
-	},
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({
 		oldPass: <oldPass>,
 		newPass: <newPassw>
@@ -26,7 +24,8 @@ const res = await fetch("/api/user/update/passw", {
 ```typescript
 const res = await fetch("/api/user/update/name", {
 	method: "POST",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({ name: <name> })
 });
 
@@ -38,7 +37,8 @@ const res = await fetch("/api/user/update/name", {
 ```typescript
 const res = await fetch("/api/user/update/email", {
 	method: "POST",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({ email: <email> })
 });
 ```
@@ -59,7 +59,8 @@ When updating the status, use one of these codes, anything else will default to 
 ```typescript
 var response = await fetch("/api/user/set_status", {
 	method: "POST",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({
 		new_status: <status>
 	})
@@ -76,7 +77,7 @@ var response = await fetch("/api/user/set_status", {
 ```typescript
 var response = await fetch("/api/user/upload/avatar", {
 	method: "POST",
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 	body: file
 });
 
@@ -100,7 +101,7 @@ On success the json data will be:
 ```typescript
 const res = await fetch ('api/user/reset', {
 	method: "DELETE",
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 });
 
 ```
@@ -112,7 +113,7 @@ const res = await fetch ('api/user/reset', {
 ```typescript
 const res = await fetch ('api/user/delete', {
 	method: "DELETE",
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 });
 
 ```
