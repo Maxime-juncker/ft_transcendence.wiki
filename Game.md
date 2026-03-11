@@ -5,7 +5,8 @@
 await fetch(`https://${window.location.host}/api/create-game`,
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({ mode: <mode> }),
 });
 ```
@@ -21,7 +22,8 @@ A `500` status code will be returned if any other error occurred
 await fetch(`https://${window.location.host}/api/start-game/${this.gameId}`,
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 });
 ```
 On success the `response.status` will be 200  
@@ -36,9 +38,10 @@ A `500` status code will be returned if any other error occurred
 await fetch("/api/chat/removeQueue",
 {
 	method: "DELETE",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 });
 ```
 On success the `response.status` will be 200
 \
-A `400` status code will be returned if the token is invalid
+A `400` status code will be returned if the cookie is invalid
