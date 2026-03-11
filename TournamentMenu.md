@@ -2,7 +2,7 @@
 
 ## Create a tournament and connect to it
 ```javascript
-ws = new WebSocket(`wss://${window.location.host}/api/tournament/create?token=<token>`);
+ws = new WebSocket(`wss://${window.location.host}/api/tournament/create`);
 
 ```
 
