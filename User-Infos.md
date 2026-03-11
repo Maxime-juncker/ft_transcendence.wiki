@@ -32,13 +32,13 @@ The public infos of the user will be the following json:
 |rank| rank of the user (currently has no effect) |
 
 ***
-### Get info with token
+### Get info with cookie
 (learn to get a token [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication))
 ```javascript
 
 const res = await fetch(`${host}/api/user/get_profile_token`, {
 	method: "POST",
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 });
 
 ```
