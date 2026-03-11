@@ -19,7 +19,7 @@ var response = await fetch("https://localhost:8081/api/user/create", {
 	})
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests
+On success the `response.status` will be 200 and the response will contain a cookie jwt_session allowing for authentication on later requests
 
 ***
 ## Login as user
@@ -34,7 +34,7 @@ var response = await fetch("https://localhost:8081/api/user/login", {
 	})
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests, the `totp` is needed only if the user has enabled 2fa authentication.
+On success the `response.status` will be 200 and the response will contain a cookie jwt_session allowing for authentication on later requests, the `totp` is needed only if the user has enabled 2fa authentication.
 \
 A `404` status code will be returned on authentication failure
 ***
@@ -45,16 +45,14 @@ var response = await fetch("https://localhost:8081/api/user/create_guest", {
 	method: "POST"
 })
 ```
-On success the `response.status` will be 200 and the `json` will contain a token allowing for authentication on later requests
+On success the `response.status` will be 200 and the response will contain a cookie jwt_session allowing for authentication on later requests
 
 ***
 ## Log out
 ```javascript
 var response = await fetch("https://localhost:8081/api/user/logout", {
 	method: "POST",
+	credentials: 'include',
 	headers: { 'content-type': 'application/json' },
-	body: JSON.stringify({
-		token: <token>
-	})
 })
 ```
