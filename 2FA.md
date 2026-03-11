@@ -1,7 +1,7 @@
 ## This section will cover how to manage the 2FA of a user
 
 > [!IMPORTANT]
-> You will need a user token to continue
+> You will need the jwt_session cookie to continue
 
 > [!WARNING]
 > 2FA is only available on internal profile (user created as a guest or via oauth2 will be rejected)
@@ -14,7 +14,7 @@ Scan the QR code to get the 2FA code.
 ```typescript
 var response = await fetch("/api/totp/reset", {
 	method: 'POST',
-        credentials: 'include',
+	credentials: 'include',
 	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({
 		email: <email>,
@@ -27,7 +27,7 @@ var response = await fetch("/api/totp/reset", {
 ```typescript
 var response = await fetch("/api/totp/validate", {
 	method: 'POST',
-        credentials: 'include',
+	credentials: 'include',
 	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({
 		totp: totp,
