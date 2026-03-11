@@ -4,14 +4,14 @@ This page will cover how to get/add/remove users from your blocked list.
 > [!NOTE]
 > This section will require:  
 > A server running. \
-> A token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
+> The jwt_session cookie, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
 
 ***
 ### Get Blocked Users
 ```javascript
 const response = await fetch('/api/user/blocked_users', {
 	method: 'POST',
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 });
 
 ```
@@ -29,7 +29,8 @@ You will need the id of the user to block
 ```javascript
 const res = await fetch('/api/user/block', {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({ 
 		id: id
 	})
@@ -43,7 +44,8 @@ You will need the id of the user to unblock
 ```javascript
 const res = await fetch('/api/user/unblock', {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({ 
 		id: id
 	})
