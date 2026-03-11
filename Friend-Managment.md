@@ -3,7 +3,7 @@
 This page will cover how to add/remove friends
 ### Prerequisites
 - a server running
-- most requests will require a token, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
+- most requests will require the jwt_session cookie, get one [here](https://github.com/Maxime-juncker/ft_transcendence/wiki/User-Authentication)
 
 ***
 
@@ -32,7 +32,8 @@ In case of success, the data will be under this format:
 ```javascript
 var response = await fetch("/api/friends/send_request", {
 	method: "POST",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({
 		friend_id: friendId
 	})
@@ -44,7 +45,8 @@ var response = await fetch("/api/friends/send_request", {
 ```javascript
 response = await fetch("/api/friends/accept", {
 	method: "POST",
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({
 		friend_id: id
 	})
@@ -58,7 +60,8 @@ response = await fetch("/api/friends/accept", {
 ```javascript
 const response = await fetch('/api/friends/remove', {
 	method: "DELETE",
-	headers: { 'content-type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'content-type': 'application/json' },
 	body: JSON.stringify({
 		friend_id: user.id
 	})
