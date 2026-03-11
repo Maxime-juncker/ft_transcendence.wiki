@@ -5,7 +5,8 @@
 const res = await fetch('/api/tournament/start',
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({ lobbyId: <id> })
 });
 
@@ -23,7 +24,8 @@ A `500` status code will be returned if any other error occurred
 const res = await fetch('/api/tournament/leave',
 {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+	credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify ({ lobbyId: <id> })
 });
 
