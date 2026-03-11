@@ -14,7 +14,8 @@ Scan the QR code to get the 2FA code.
 ```typescript
 var response = await fetch("/api/totp/reset", {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+        credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({
 		email: <email>,
     })
@@ -26,7 +27,8 @@ var response = await fetch("/api/totp/reset", {
 ```typescript
 var response = await fetch("/api/totp/validate", {
 	method: 'POST',
-	headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer <token>` },
+        credentials: 'include',
+	headers: { 'Content-Type': 'application/json' },
 	body: JSON.stringify({
 		totp: totp,
 	})
@@ -39,7 +41,7 @@ Once a 2FA code has been validated, the user must provide the 2FA code at each l
 ```typescript
 var response = await fetch("/api/totp/remove", {
 	method: 'POST',
-	headers: { 'Authorization': `Bearer <token>` },
+	credentials: 'include',
 });
 
 ```
